@@ -1,0 +1,10 @@
+server:
+    isProd: false
+    port: 8585
+    pg:
+        user: "***"
+        password: "***"
+        host: "***"
+        port: ***
+        database: "***"
+        sllmode: "disable"
